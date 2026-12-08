@@ -1,75 +1,355 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "rows": [
     {
-      "Date": "2026-12-06 19:49",
-      "Article Name": "Vestas investigates blade incident at offshore wind park in the Netherlands - TradingView",
-      "Article Source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYnktQjducVNTajZlRWt5dUVpb3dHMGt5ck41RmFrUTZ2SXFkMzRSdGY3V0lmTmdIQ244RG1YbmY0TUh1Y0czZzdYQnRacGpLRmRtT2g4ZFNFRHFGRWZxeU4yQVJqWDJoWko3MFNHRWZyYzlWWWpZaWg2dUx5NEsxUnZ2MU11emhqTm5HVjQ5MThvZEhFWHBndTU0SlNNM0hMRlFkSWRwd3RZOU8wa2NiZVR4WDJZMzFIVFI3a180X1pRRkNmS0Z3ZE5XYU5vRVRFTGVTa0VtbDlkQmpwOFE?oc=5",
-      "Key Phrases": "offshore, blade",
-      "Summary": "Vestas investigates blade incident at offshore wind park in the Netherlands TradingView"
-    },
-    {
-      "Date": "2026-12-06 19:52",
-      "Article Name": "Vestas V236 blade breaks at Hollandse Kust West - reNEWS",
-      "Article Source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdko0WUJHYU8wTzRYZEFQNEx1OUQwMUpoczcwWENoNGgwS0tHeHo3WVVwTkpSM2oxRjZCSVBzYTVabnNrVjhyeG5idzU3a1FuUlB6V05PdTI1RDhIbV9LNXdnRE5nX2RTTHdkNXFkNXJkeDhtczhHU1hZcUxPQy0ybkp6bWFEemRlVVlVYlZn?oc=5",
-      "Key Phrases": "blade",
-      "Summary": "Vestas V236 blade breaks at Hollandse Kust West reNEWS"
-    },
-    {
-      "Date": "2026-12-06 19:29",
-      "Article Name": "Vestas Says A Turbine Experienced A Blade Incident During Operation At Hollandse Kust West Wind Park - TradingView",
-      "Article Source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZE5yVmY5Zko0XzhlM2VyNkw5WjY3WE1TekZLS1dMc3hvTWw2ZmJsMHIya0ljX3RrejFVNGZNbzBzUi04MXpnazBQZEdVUmFLTk9qVjFCXzB4V04wb212UWFEbGtPTjV3NVdzYWdLbDk2NUFHRmtkdFQ1SUxsNnBjekF5REtTaXJycmJhZTk0N0h6LUVkQW5YeXViaWtkTF9veHVoSUNxVVM1RzByQU1IU3BzNzM4NUh3eUlOeUlSQV84SnUtUDExSTFuWXVqdHdOczhTUU1OQlAwWUhIQWVvSUw5VW1GS0FzeWc4ejJsT3ZiZEozMktNQzJVVWp3WEE?oc=5",
+      "Date": "2026-12-07 11:50",
+      "Article Name": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks - Bloomberg.com",
+      "Article Source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWREQkdfSEZVTDRqSXBMZ2gySFJ3NkVnQ3FxMENLYXdsaVV1ZS04ZlNSZG9FMjE2N3JzZ3BwY1VhRFpLYjdObjRmT2lLZnVEeFp2eVVRSUJOOTl5UzFITUtfS1NUVlBIWHZ3MDZUcl82c3hfOGZxMnc3TVI5eW96MnlYVmpEeTJneTlnSm1CWjd4ZThoMHlSVHh0SjN6UEZnd1JHdkFEWFI3ZHgxb1l4WQ?oc=5",
       "Key Phrases": "turbine, blade",
-      "Summary": "Vestas Says A Turbine Experienced A Blade Incident During Operation At Hollandse Kust West Wind Park TradingView"
+      "Summary": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks Bloomberg.com"
     },
     {
-      "Date": "2026-12-05 21:13",
-      "Article Name": "Vestas wins 84 MW Mount Munro wind order in New Zealand - https://megaproject.com/",
-      "Article Source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLW41bzRRa3VfNXd1UlAyVVBSNU5USE5Db2pWWjJScTJ3aDJjWEpuYW5HTFpWNk1yaDFGRkFaUzZwRUhRa1pBUHJYMXR1Q2RmY3ZwQWR0QlBKT1pOUW5BTjRXV0xUWkczVlpfQklZM0lPV3l2cF9lSHBJcDc1NFdSTld0S3lzd0F1ZTBMQUFXY0o1bUk5b1dMSlRyNA?oc=5",
-      "Key Phrases": "order, MW",
-      "Summary": "Vestas wins 84 MW Mount Munro wind order in New Zealand https://megaproject.com/"
+      "Date": "2026-12-07 08:59",
+      "Article Name": "Vestas investigates second blade failure on flagship offshore wind turbine - Ocean Energy Resources",
+      "Article Source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWHpOaUFudXhBTlItanRXUUtGVERKUkl5VURES0k1M2QtdGJpQ1ZtMHROcndJY1VaTnJMYnZpUkNtYmNtTkVNZTA3cG5mb0xDSWd6RnRnMjRiM0ZWXzNXQjJwcklqNi1pS21oMEVEZUVQRmtYSmEwOFpERmRNZVNtM2hEQXJmb1Y2VzhMTW5kVENJcWJMdEk4eXZFWWhDM1lLSXhkVG9ldEdGRldGQzlaZFg4OWY0ZUNZUGRHZg?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Vestas investigates second blade failure on flagship offshore wind turbine Ocean Energy Resources"
     },
     {
-      "Date": "2026-12-05 21:13",
-      "Article Name": "Southern Power Completes 512-MW Millers Branch Solar Plant in Texas - https://megaproject.com/",
-      "Article Source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWpNYXc1TmZzal9NSFotN0Q1LUVLS2xzemZBOFNLV3htcUNWSE9jTncycU9TZDdfYXg2YnRidkQ3Q1ZneGpIVERuVDAwVk1rcnp4ZG5hSGR3YnoxbUpKMWozdjJyOXg4VDJuemNxVnhUOWdWTkIydXdEREw5R3hXdTJ4UWFFRGhnbVlycXlXOEEwWFFUaWNtT0FZUzBnMU5qRkpHX3B6bFN2cVE?oc=5",
-      "Key Phrases": "MW",
-      "Summary": "Southern Power Completes 512-MW Millers Branch Solar Plant in Texas https://megaproject.com/"
-    },
-    {
-      "Date": "2026-12-06 20:15",
-      "Article Name": "Vestas Blade Breaks at Dutch North Sea Wind Park - Wisevoter",
-      "Article Source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZalRHMFZJMDUyRmtDWlhfM1VJRV8tM1A1NHBrcmdDb25MRzd4XzNQZ015OC1QZVVsSHdIR2hSa1B3U2Y5aWdRVzdhZ0x3dEszaWtfSHk4VVhoakNrLWhYZ3QzNW5RNGV0eGxYaG1FLVhVM2lfd1M1bGpnZ2lKOWs?oc=5",
+      "Date": "2026-12-07 15:30",
+      "Article Name": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea - Crude Oil Prices Today | OilPrice.com",
+      "Article Source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWJ4OEg2VHc4Y2dRdC1BT1BXelY3bHZ4M09rODRjeTR1VmZsTi1iRXowQVo5UUYyMlN4b2VsNkJvelRkR3ZxcDNodEh0bmVhS1JoT19saUlJaDlwcmdGNDJzX1hHX3BscS13X3BoLXdHNjRhbk9KaDBjaTdjSXJDNDg5ZDdwM1FNNzBtUTAxQ09ZN3BHRXhYMXNvU1FDaWJNS09ZUENfWFY0cllPOGV1ZnZ4Rldod9IBuwFBVV95cUxQcGZNN0t3T3NleENaVFpGSGxZYWZDOGUxNGJqV2w4R2lwNmFZeFo1MlVCU3JXSEhYMnFFbE5nVzdSbFJBQzZpUG5HY1JESFJWMUpaTXhYXzZBUFFpLXplOThraG9jTFVROUhKRUFzRmc0MmlwNkpYOXI3eG9lcUp4SGJTM1Q5cHkwUndKVnpSaHhpWHZlcXRNRzZvRl95NGxaaWRSTFlkdlQ4MnQ5dlc3TjgyWnFudVpNOXdF?oc=5",
       "Key Phrases": "blade",
-      "Summary": "Vestas Blade Breaks at Dutch North Sea Wind Park Wisevoter"
+      "Summary": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea Crude Oil Prices Today | OilPrice.com"
     },
     {
-      "Date": "2026-12-06 17:32",
-      "Article Name": "The canal boat that led Lisa Suggett offshore - Pathfinder International Magazine",
-      "Article Source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYndQYml6NjVUMVJxOE9TM2lmU2pZNDhWeU5xUHMzR2NFUDU3bDl4YUEyOHFTdjI2aVlZZ29ZVnZWY0VCM1ZBekZ5YnhveXJCTEpISUppcnBfM1pTYTUwdlhDYWY3WEZrRWlDVnJ1MkNmOEIzcnJTRlBwMTJpQ0piM2pjOWlqNkJuNDI3Qg?oc=5",
+      "Date": "2026-12-07 22:30",
+      "Article Name": "Vestas shares slump as latest offshore blade break spooks investors - Recharge News",
+      "Article Source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdDdCOTFwbUpCbHdGbHNYTzdla244SUstQWIxdXpONTN2VXNMY19IeDk1NXo1R1FfU2JfZElBRkFreDBBaTBrSjhTNURaZE1RX1ZqWWdmMDRTUWFkdms4aEQ5UUdLMWVGcVpwTE4xcFB5cDRWcklhTl9SV1ExQ3pIdVFtYUdMbFJjRUxnbEpyRGs5d1JuQW9EaDFjNnExcjdEZWVRQ2FLMXFiTVFGQzJYWEYxcFk1WkNERG51RC02MA?oc=5",
+      "Key Phrases": "offshore, blade",
+      "Summary": "Vestas shares slump as latest offshore blade break spooks investors Recharge News"
+    },
+    {
+      "Date": "2026-12-07 09:36",
+      "Article Name": "Vestas shares slump 14% after turbine blade breaks at Dutch offshore wind farm - Investing.com",
+      "Article Source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa3FudzFtTDBwZ216VXdCWGJtdk9zVEh1YUt6SjU4TFJ4T2hDOVZTLUNyR1BENWF2OEh5am95emRyY3hzQnBwWDd1RXFGUWZKSEFycE1ocTZuXzVtaHN6QmFvUm5pSUhuaktRdUZTS2kwdEpsb1dmdGIyLUFPVUk5Zk9DUzNlWW1KTTNxejJjODA4SlltX3p0bm1MUUZQMjYzcW5DQnRCdXJsRE1GQXJDNjZjR1EtUlFLZUhVdWtQZ0RaX2FhcU9Xc3dGaGRVaTA?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Vestas shares slump 14% after turbine blade breaks at Dutch offshore wind farm Investing.com"
+    },
+    {
+      "Date": "2026-12-07 13:48",
+      "Article Name": "Vestas shares sink after wind turbine blade breaks at new Netherlands wind farm (VWDRY:OTCMKTS) - Seeking Alpha",
+      "Article Source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0picm1BTlBWNkRRSGVKZTRRNkFjQi1McDM2ejhSNm5VMUFiQXp1a283dmFrYjUxSWQ2ekZ1QzF6Uy04RTJHMFhQYlBIekRPQ1BXNDMxRnNoZENneVUzd0ZVYkp0Qmd2TkZtRnpGZ3FDdlU2Vk5QTXEzcVdaNmlSeWFvcktBQTluSGpkSHdTLWxzTmxHYk01TGQzQWlxQ3FnTmdudFBGdVBOU1RLVlYtRENZVGpOalNY?oc=5",
+      "Key Phrases": "turbine, blade",
+      "Summary": "Vestas shares sink after wind turbine blade breaks at new Netherlands wind farm (VWDRY:OTCMKTS) Seeking Alpha"
+    },
+    {
+      "Date": "2026-12-07 12:37",
+      "Article Name": "Vestas turbine blade breaks at Dutch offshore wind farm - Wind Power Monthly",
+      "Article Source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZUs3WkMwWWlNNHBmeVJSR2QycmRHVWhmcTlwSGN1c3pDclBJQUdIRFNJbUY2a1F5VlVXRHlKWU53cHhNRU92bzdfdjVvUkltVHgxSXRkUG8waEN4WkxoMTBnZi10dUpQdDIzNThJazR3b2ZTUUV0dFBaOXJILVJfLXFGRk54TEItbHRLanB5MkVmS0ZoZ2dUWVFpeFR2NUh1YjU0?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Vestas turbine blade breaks at Dutch offshore wind farm Wind Power Monthly"
+    },
+    {
+      "Date": "2026-12-07 07:29",
+      "Article Name": "Blade snapped on Vestas offshore wind turbine at Kust West - EnergyWatch",
+      "Article Source": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyM0ZTaUlSdFl2YjVpSjExd1J2U25WR2VTYjBKSVlUMjJLbS1TaXlNY3FpT0dDN2czNW1Ud2VjelpuSjBVQzg3OEZHZkNnZ2pOcDgxbXJKWWdMRC1vNk4zNWMxdGlIUWlUWlE0?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Blade snapped on Vestas offshore wind turbine at Kust West EnergyWatch"
+    },
+    {
+      "Date": "2026-12-07 12:05",
+      "Article Name": "Vestas confirms blade break at Hollandse Kust West offshore windfarm - Riviera Maritime Media",
+      "Article Source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYi1uTGs4aTRoSU5sNXZEcGVwTXBFbXpRUnkteC1iSEZaZkJPS3hrQ3h1MmMxS2VIbkJfZ3VCeDlzem1Ta0ZDMmFWNGpta3o1bE1RTG9ZSTc2cDRBSzIxSlpnZ3JrZnBGcGtOVE1BenJuWnZ1blFRSW5UdkItdERxVC1VT1ZtSHVRRXUwX0pjNWhlMzdNTGRCemJ0MXlob0YwMmVnTjlaVEUwa19MakxyX0hIdHRzX3dY?oc=5",
+      "Key Phrases": "offshore, blade",
+      "Summary": "Vestas confirms blade break at Hollandse Kust West offshore windfarm Riviera Maritime Media"
+    },
+    {
+      "Date": "2026-12-07 07:48",
+      "Article Name": "Blade Breaks on Vestas Turbine at Hollandse Kust West Offshore Wind Farm - Offshore Wind",
+      "Article Source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeU5zY2dDTFpPcXktSExIMjA1b3kwcnQtTHV1NWI5S1RCOVZTdXRlVlZDMnRCb1R0T3pSWDhRQjRNV1JVZDM5Wkd2ekN4bHZKV21WMTVfb2NmQ0pHSjI5aDM5aHJJbXNjVzJEdkRSMGdnMm51NU54emJONWJIOFVkVW5tcEI2X2MwRDFleGtFSGk3Y3FJRjJJWGpucEYydjF5R1lIYVdzY0tUYnUzUWE1Q3NR?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Blade Breaks on Vestas Turbine at Hollandse Kust West Offshore Wind Farm Offshore Wind"
+    },
+    {
+      "Date": "2026-12-07 08:35",
+      "Article Name": "Vestas investigates blade failure at Hollandse Kust West wind farm - TGS 4C Offshore",
+      "Article Source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa3ZWUTRqek5wRTZCMFprdkR3M0xJSUotZnQyTFZJLWRJN0xkdGUxSWlqZHhNaGhmbE52aHRHcEZ3dURoS0pCZUY3dXI4U0hLOVFXb1RNWlNTNzhUc1pidERELWUySVNkMERETnhRazB6WVgydWdMUE1JREtRMlBzbW0xalgwT1dFbTVmRThJdms3a3NrWTg5RlBVcU11bURGZ2RIMTFhUnNOVW8?oc=5",
+      "Key Phrases": "offshore, blade",
+      "Summary": "Vestas investigates blade failure at Hollandse Kust West wind farm TGS 4C Offshore"
+    },
+    {
+      "Date": "2026-12-07 10:16",
+      "Article Name": "Blade Breaks on Vestas Turbine at Dutch Offshore Wind Farm - Offshore Engineer Magazine",
+      "Article Source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcTE5VWVaelk4T2p5bmNXNlZiNDVBMy1BQjJCM0tzcldjYzlZa21XVG9DUDdETXBWMzVTTGNHN3pxaHpTNy1UTjl1Vy0weU9jY0VoVXU0d0l4aHdhYi1hZC03el9vMEU0empyMlFmZDVrVFhpWTFMRjY2QjF2NXgwSVNRaFBNNzZJTHFIUlVmZnRkcmFHNFV6SXAxR1I?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Blade Breaks on Vestas Turbine at Dutch Offshore Wind Farm Offshore Engineer Magazine"
+    },
+    {
+      "Date": "2026-12-07 10:32",
+      "Article Name": "Vestas Shares Fall After Turbine Blade Break at Dutch Wind Park - www.marketscreener.com",
+      "Article Source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGZYWG1CX0J5T3ZheEZUYmsxZEdFaVNES2FVWWZsZk9YNWpIOTdZUjVCR3VtYkVqYjJYbUlwZElwTmN4R2tMZXhyMWNnWjBBOHRVaHNmUlZpSlZCT1RmWFM5MnBkaFVvQ0hxUUlVNk9lQkJCaG5Qa3lNYXptaTRMTHdqVVNVZWotcFZPS2FaMEVnOXdRMHVHWHBhZzF4ckxWSW9OOXFTTzBjUER0bjVoZFB3TEI4bGc?oc=5",
+      "Key Phrases": "turbine, blade",
+      "Summary": "Vestas Shares Fall After Turbine Blade Break at Dutch Wind Park www.marketscreener.com"
+    },
+    {
+      "Date": "2026-12-07 08:35",
+      "Article Name": "Vestas blade breaks at 760-MW Ecowende offshore Netherlands - Renewables Now",
+      "Article Source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2x4MzhMNk5VT3QtNjBuc2V5VGhZNm40ZlVOSHlrRWxrWnFWYjZTeFJUVGFYSGZjTUhmM09OUnY1SjVKalVNY2JzMjJoVDRJS1czMUFUWktXUk1OaFNnd1lzVWJxZ3E4Q01oNlVkY0ZobDdhb0FVdTBqaGtFYXR3WG5vLXBPV0xnTEpYZ1BTZnNCN3puVkpxbHNzSEFBa2pY?oc=5",
+      "Key Phrases": "MW, offshore, blade",
+      "Summary": "Vestas blade breaks at 760-MW Ecowende offshore Netherlands Renewables Now"
+    },
+    {
+      "Date": "2026-12-07 16:35",
+      "Article Name": "Vestas Shares Plunge 16% After Rotor Blade Breaks at Hollandse Kust West - BigGo Finance",
+      "Article Source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ndEY3ZnVXem0wY1BBTmRVYTdIb3Vvak9PTlFsSzA0Z184bXd2Ui1Gai13VDBDMDJHZG5wZlIyX1RSMENRMmlEWExBYTdJV0hhMFlUMC11TU82MFBzSGNvRGVFTWZranR1bzJBNDBxYkNQZlE4Y3c?oc=5",
+      "Key Phrases": "blade",
+      "Summary": "Vestas Shares Plunge 16% After Rotor Blade Breaks at Hollandse Kust West BigGo Finance"
+    },
+    {
+      "Date": "2026-12-07 06:43",
+      "Article Name": "Vestas hit by new blade break of flagship offshore wind turbine - Recharge News",
+      "Article Source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2dJNkc3Y1Bxa2lmaEVFNTdRTllpWDdIbXR0S3pzM19wRWp2RU40YzZvREZkMDRQVHdXUnA2c215QWc1QlhGVlplUVNLZmZpd1B3XzI5QWhjelRYYXVaQngwdklnSk9KZWIxcEJyVU5HTGpqQjMtRGtzWUFIbHhVc2h1UHk2bGl6cjlvLXZGSkd1dGJ4Rm1aVE9haHlkNElJUDJvWGlHclFLRjFZbVI0empzNnlvS3pEY0E?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Vestas hit by new blade break of flagship offshore wind turbine Recharge News"
+    },
+    {
+      "Date": "2026-12-07 15:37",
+      "Article Name": "Vestas wind turbine maker shares fall 15% after blade failure — OilPrice - UA.NEWS",
+      "Article Source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2VaSGFMSEtDX3p3cEdlN0lTOFNJNzd5Q2ZMeU50bVJWc1B2dlBJQ2FvTXRVR3pRbExIWG9nOERPQUkwVlpLR0FYU1VyWTZzeHc1QXRSNEZvdDRrWENhOXFsX0lHUFJuV0piMWdOZEJPeExXSmJlaG1qUGlBVzN4alpLMmlBNGNOd3AtZVJkRlFKV0F2bFAtYmVZYlAtcVlILXpXTFhXRmppQ0MzTzdObDZn?oc=5",
+      "Key Phrases": "turbine, blade",
+      "Summary": "Vestas wind turbine maker shares fall 15% after blade failure — OilPrice UA.NEWS"
+    },
+    {
+      "Date": "2026-12-07 12:10",
+      "Article Name": "Vestas drops over 10% after another blade failure on flagship offshore turbine - EnergyWatch",
+      "Article Source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xS2VRV092bDUwc1haekU0cndVWmdCQmRNenBVbm1hNnhRZ29yTGlTOW84VVJxRlRFd3hYMzJvclVuMnBsbGNXM29uVTRCZjVIcGRNZlIzNW1BakdKRmR1akR0SkYzTGlOYksw?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Vestas drops over 10% after another blade failure on flagship offshore turbine EnergyWatch"
+    },
+    {
+      "Date": "2026-12-07 08:56",
+      "Article Name": "Vestas Reports Blade Break Incident at Netherlands' Wind Park - www.marketscreener.com",
+      "Article Source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaW1lTkNXcXp0WkhyZ1pOVWd3WmhUenlvdU9sNWladjE2MGdSSnZFek9Rc3dNekluUXd3ZnlDWkpWMVFGa3RXY2NRUWhfalJ3aGQ2T0VqTkFRZnkwWWVycGVEVkVoMDJ3bzR2MmVQUWxWYUZ4ckFXbTZSUDZPclBaMy1yNHc0MGJZcUNNS1U3djBWMVQtNHhFbEZSZE5CdXJZREFVLUNNQTE0Mi1xdTUzSkNPUQ?oc=5",
+      "Key Phrases": "blade",
+      "Summary": "Vestas Reports Blade Break Incident at Netherlands' Wind Park www.marketscreener.com"
+    },
+    {
+      "Date": "2026-12-07 11:55",
+      "Article Name": "Turbine switch \"saved\" Skyborn's support-free offshore wind project - EnergyWatch",
+      "Article Source": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmNmZuZHVubV9zTVBGX1QwRDdUR2k4Yl95YkhHbHU3aE5IbGFjQWY2cHQ5eGdyb0loS1g0Qk0wX29seGpweGQyV1pOVVU0TXpVczRmTll0NXVuYkZDeWlWSWYtU1JnaC1aWi1n?oc=5",
+      "Key Phrases": "offshore, turbine",
+      "Summary": "Turbine switch \"saved\" Skyborn's support-free offshore wind project EnergyWatch"
+    },
+    {
+      "Date": "2026-12-07 08:55",
+      "Article Name": "Vestas sinks 14% after turbine blade failure - Breakingthenews.net",
+      "Article Source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTUlBZ2Q0cE1RRFZCN2VwdVlJT0FFQXE3aEZqaTJvQ0lvLVVOLXJOU2cwMXY4R09UUnV0bDEtV3M2b3kxNm55dzREYlFJUjRYMXNzeXlTcC1YWFFZWVBVdS1vZmo1MUhNazVKMGE5blNwQmhmZDF5WFd6ZjV6SGdES0pWN2ZGSDhGYjhqOXdmWVR5UQ?oc=5",
+      "Key Phrases": "turbine, blade",
+      "Summary": "Vestas sinks 14% after turbine blade failure Breakingthenews.net"
+    },
+    {
+      "Date": "2026-12-07 08:19",
+      "Article Name": "Vestas plunges 12 percent after blade incident - JP Morgan sees risk of high costs - www.marketscreener.com",
+      "Article Source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkp2ZXo0dXdoaTNydlpEU0dabk8zeHBxRUFwajNTdnRmMklwUExpYkE0YXpwN041Vm15VnBuOWxHZkxYNy1LQlJTNmpoYmx5aElPWEtta1R5aWRJaE9KNzNjQTdGaVVXb1NiSWdlbHhnWGNXdkZnMXBJVWFtbXdkaHRVSUV5NlZOZ3l3dUNjaTF3OG44VkNpUy1vd0JrbjFPc3VEZlYwbXdGZy1lQ0JqS1N0dDJsUTVLUFhQWVk4eEZCenBYTEtxYXZoN2h5UQ?oc=5",
+      "Key Phrases": "blade",
+      "Summary": "Vestas plunges 12 percent after blade incident - JP Morgan sees risk of high costs www.marketscreener.com"
+    },
+    {
+      "Date": "2026-12-07 14:59",
+      "Article Name": "Vestas shares plunge after turbine accident in Holland - The Copenhagen Post",
+      "Article Source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYVdrSHlfMkpSNVgwRUxhUDM2WlhPZk1uVHp2Q0p0bmNRaUhSS1J2TDEzT3NmUVZOSUhjY0RCSVk5dE4yTUJORm1jZW5KNDVPeTB4b1V4Z1kzTjI5djJpNFYwN0xhY0NhRjJyb1c3X3h5NXNXTkoxM3NpaHJneURNRjVadEtvY0R3c3F4VUk4NllKUlpjS1FmOHJqa3JuS3lI?oc=5",
+      "Key Phrases": "turbine",
+      "Summary": "Vestas shares plunge after turbine accident in Holland The Copenhagen Post"
+    },
+    {
+      "Date": "2026-12-07 16:53",
+      "Article Name": "Vestas sinks 18.5% after a V236 blade breaks at Dutch Hollandse Kust West - MLQ.ai",
+      "Article Source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYmpZZTd6NElHMUVJMmxBeWRPMHViVElHdDczSnN5dGNSamFOQm5fcGl1M2VxREZYVjRmdVB5dld6dzJWTkFTRWNNXzBSWnNUSjFBUU0wOWR4cklmMDFweERUYmNybVl0WEF6WUFPWUtPcklHa0ZfTzVYUkNKYnpJcXYzNkxvZWdnUnRtZmo4UThWa1VGMXc?oc=5",
+      "Key Phrases": "blade",
+      "Summary": "Vestas sinks 18.5% after a V236 blade breaks at Dutch Hollandse Kust West MLQ.ai"
+    },
+    {
+      "Date": "2026-12-07 09:23",
+      "Article Name": "Blade breaks at world’s “most ecological” offshore wind farm - Renew Economy",
+      "Article Source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazJJaFoxNFJwNkxmS0IzVVB3Y1NVVURMR1lnVDJnTDZUUHZYekROcWhYRzZBZEQ4QkJ1b21JVmVmdTVNamg5bXZ3MTJrX2xZYmFpWHM3Rk1FbzdQMFdhMmpFZjFhcUotbGEyX0wtQ3hLTllqcmJkOV9zSVhFUVVuNnEzTENGZUtnM05kbFdpRdIBlAFBVV95cUxNZkI4bGZaSUFlQjNodzFLVUdOQWlRRW96ZjFycnV1WE41OFhvdkU2TW9aT29oTWxfRUg2UmU1Um5qS19tVHBrQUFWVm9VdzBCUkUzTTJkdDFDbWZWU0VmWFN5eThpZm52aXBUNDB5bUpMZURweDZSZ3FTajhQNmVHSGZFYWFPUGk2S2puTWpDX1lvUDNI?oc=5",
+      "Key Phrases": "offshore, blade",
+      "Summary": "Blade breaks at world’s “most ecological” offshore wind farm Renew Economy"
+    },
+    {
+      "Date": "2026-12-07 10:24",
+      "Article Name": "Vestas shares drop 15% as another broken blade worries investors - London South East",
+      "Article Source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmV6dUJzUF9RZm81czd1SU11ZGYwdDFrQzFDVjBvU3pJOXpqbEh3T1REQnlNUElzV3VTTVlsUEp3QjhXeHBjOExyVlFveTdvb2pWQ2VSdzRvekE0OTNBbS1ZaGFrOGhYcXo3WUVnb1Zucy1rVnpIQmxKdUJZYzNUdDJVVDd6MEUzV29LWUthYm1ZcU9UcVpKT0NtTEF4emNvNHFSNlZQY09fU3dUakhCQg?oc=5",
+      "Key Phrases": "blade",
+      "Summary": "Vestas shares drop 15% as another broken blade worries investors London South East"
+    },
+    {
+      "Date": "2026-12-07 17:06",
+      "Article Name": "Analysts doubt relinquished German offshore wind sites can lure developers - Recharge News",
+      "Article Source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblgxRDJrWDV0c0ZUWWJrZk9WczYyUnU4YVZOaGJCRmgySGdfMWlCRU9rVTl5bkhJQkJiRkkzeGxTWlJDbkpHVWNYb1hSQlgzalZiUHYweTVVR1J4Zi0tT19vYmFhUTZmUkFobGM2Y0ZLY3c3MHlSczJWRUY2V3Y2U2d2YmJzSDBGNUxMVkxsalZOZnkzQXVQLWJrV045a0JsQ1dyU1JqSEFaa2ZfQUNCMGdRakgwWEFTQ3pXazVjTE53UQ?oc=5",
       "Key Phrases": "offshore",
-      "Summary": "The canal boat that led Lisa Suggett offshore Pathfinder International Magazine"
+      "Summary": "Analysts doubt relinquished German offshore wind sites can lure developers Recharge News"
     },
     {
-      "Date": "2026-12-06 14:50",
-      "Article Name": "Omterra selected for Dogger Bank South turbine supply agreement - TGS 4C Offshore",
-      "Article Source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEFKRTZlVmpsendRa3VuMDE1d3Rnc3dhNnNEQnlmMGFYWndGb2p1dzBrRWZUaGlHWkxhNVdoZTVNMWdIczE4MTFrYnFWZkJTNXRqUDZYSDZwX1ctUEZlbmtxcUhkUHVTRFNaOVZmcmc1T3I1Y2pNUkIxaWRFdzhncG01bkwxV3lOZmppdnJ4dXQ2WlFWbk1YMU51OUVEdkEwX3hwMDFnbw?oc=5",
-      "Key Phrases": "offshore, turbine, supply",
-      "Summary": "Omterra selected for Dogger Bank South turbine supply agreement TGS 4C Offshore"
+      "Date": "2026-12-07 09:26",
+      "Article Name": "Blade incident at Hollandse Kust West offshore wind farm - Windtech International",
+      "Article Source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzlpUUR3N1JvZTJUNjZVWktpNEo2QlV5cVRCM2Q0ZExGUEJXOEgyX2p4U2NnalY3NC1rNWEzU0Y2bEhtczd3RDIwdlNSX3NtbTJmRUpPNkpwUENrTEtMaVZwbVY5d2lVWlJLUnhGWFFkb0UxOEhMNGJPOFhYM0p4azZrdDF0Ty1wVzlwdm5jUmtFRTBNdng5MW5Xdk1vMjM0NVlsWFZrNExGSC1RdWVqZ2k0VC10MHVCVWc?oc=5",
+      "Key Phrases": "offshore, blade",
+      "Summary": "Blade incident at Hollandse Kust West offshore wind farm Windtech International"
     },
     {
-      "Date": "2026-12-06 14:12",
-      "Article Name": "RWE Lays Foundation Stone at Weisweiler as Windbostel Swap Reshapes Offshore Portfolio - AD HOC NEWS",
-      "Article Source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd1BidlNZXzV1d004S1YyOXNYbGJ0MXBzVE1BM2hqQlhuemxjYzMxUnNNVkZQeE5mYzkxVEF2c1Y5cFhlT3pUQmFFWkZ6X2J1MDgwUnpIV3MtOFdjLXUxdXpLVzVxR0RTUlhlcGM1WlFsVmw2M1lPV1FHanVVM3YzQUdkNUYyUEhNRF80c1VKc1pBeDhUN3R5dnJyWHAweWl4YXYwdkhxQkNvWVhBWC1sZ1Y5MXVNSjhhTVJYZlJCTzQ4bkItQ3puVFFZc0JlYUZpNTR1bEhsMC1DZ0JmNFBkTDdQX0VsQ3pTOENNbHpiRQ?oc=5",
+      "Date": "2026-12-07 18:26",
+      "Article Name": "Vestas Stock Sinks 15% After Second Offshore Turbine Blade Failure - Dosya Haber",
+      "Article Source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzRkSld5Mkk5ZC1PUGxSdlJqSGxNY3l4YnhGaXJwMjZWd3lSQXJ5MjVGLWZ0Vmk3SjNHR210Ymh3WjJTQVptQm5ielEwMU9Ick82YVJrMC1UWVFjbm9CUG9aUEJOcXNkTGtIYlc2MHJ6ZXJQWmtkdEk5YjNNX1JFWXVEYmRWTHpDSll5Z2tPeXdPTGlYaXRoZzFMazhfc0NSeXpPOTg1UEhtbmJP?oc=5",
+      "Key Phrases": "offshore, turbine, blade",
+      "Summary": "Vestas Stock Sinks 15% After Second Offshore Turbine Blade Failure Dosya Haber"
+    },
+    {
+      "Date": "2026-12-07 21:19",
+      "Article Name": "GE Vernova (NYSE:GEV) Secures Wind Turbine Order With Long-Term Service Deal - Kalkine Media",
+      "Article Source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmx6bVBPLXZ4Q2VlUkQzcTEya1J0YkN5Wjhxa1BjU1hCNEdfaHFtbWdiY2JRams0N1FzeEsyaEwxZUljSmYzYkljczc0NGlTTnUxVjBVeGdXLU9BMG5CQ3ZqcDA5dmdCdGZJY2lMbTBpMDAteWhzeHdBelVJUS0wUWdfd2stU3NSZXBRMjY2SjFyRktFYmJZcWJSb05DaXpCRlE1WGU2ZHU1dlRRM2x5VkxmUnh4SmJ2YUx3?oc=5",
+      "Key Phrases": "order, turbine",
+      "Summary": "GE Vernova (NYSE:GEV) Secures Wind Turbine Order With Long-Term Service Deal Kalkine Media"
+    },
+    {
+      "Date": "2026-12-07 16:05",
+      "Article Name": "JPMorgan Cuts GE Vernova to Neutral, Warns Power Orders Have Already Peaked - BigGo Finance",
+      "Article Source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzclF6U3E3RWUzaGhqajlYa3lEb05DWE04UkZnOWpianFQYzNXdlZnbWRZbU0zcmNiaVlWRmdoQkxTTU13dUNibm9pRW4wcXVMMkt2RmNhb1ozQnhuTU5mUld3dzh2RFZBNkNaQjVuUjUyU25wb2c?oc=5",
+      "Key Phrases": "orders",
+      "Summary": "JPMorgan Cuts GE Vernova to Neutral, Warns Power Orders Have Already Peaked BigGo Finance"
+    },
+    {
+      "Date": "2026-12-07 14:44",
+      "Article Name": "GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project - Yahoo Finance",
+      "Article Source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjBVS2o1X2dxUUtUellONkx5NkhwXzg3VUVQcjRVZmJUVTZCc2JuTGg4cTEtVmdERy1ZN1VBODliaHJrSS1pZmVKeUhCZ0NBaHpXWVgtRW5BVmZwZ1hOY0c2ajByUVZLQVg5X3hrMzlyQkgtSW9ra0p0X1ptc19PT0gyTGRLVHFxMjVTVGNSZVVvWElzRWc?oc=5",
+      "Key Phrases": "MW, contract, supply",
+      "Summary": "GE Vernova Secures Contract to Supply Three Gas Turbines for 150 MW Canadian Power Project Yahoo Finance"
+    },
+    {
+      "Date": "2026-12-07 15:10",
+      "Article Name": "GE Vernova stock: Company secures Canadian grid-support contract - AD HOC NEWS",
+      "Article Source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEJGdjkteGFlSnoxTzBNX082Vmh5X2ZaMlBUbk9jSVBMVFdlckhDQ1gzNzJqOTQ4WjJkcGRudWNMUUZ1Ymg1VXJWaVQ4ZmZfUVczMFJBdVdpRUkxUVZfV29PbWJWaDdZVVl6ZllOMEtUSWVVd0tQeU0yWmpvYnNyN2VRbEVhb3E5VlZJNDRySjZNZ3B3ZGZ3dWlBTmRvWUV6a2FOQlJ2bVRVT3h1TEJGUFBSRGhxQWdyNm93TWRaZjd5Ujd2?oc=5",
+      "Key Phrases": "contract",
+      "Summary": "GE Vernova stock: Company secures Canadian grid-support contract AD HOC NEWS"
+    },
+    {
+      "Date": "2026-12-07 08:09",
+      "Article Name": "China passes 50GW offshore wind milestone - reNEWS",
+      "Article Source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUx6NVhFMFNGazkzZnlEbVlDY1VlRk1jaXdqRDVxWEZxaVhad0xRRHJSWlJMY3Rkcng1Vk9WZDlaTm9GYWFLM0FnVmZhZmFuTTI4ZExEOV9rSjFpcHdhTHFuek1wdmpUd1drVDVTOUVTUjFKdGNqbFlrQzZ3OWhyRW9xZ2ZXZw?oc=5",
       "Key Phrases": "offshore",
-      "Summary": "RWE Lays Foundation Stone at Weisweiler as Windbostel Swap Reshapes Offshore Portfolio AD HOC NEWS"
+      "Summary": "China passes 50GW offshore wind milestone reNEWS"
     },
     {
-      "Date": "2026-12-05 23:02",
-      "Article Name": "Neoenergia Wins 210 MW of Battery Capacity in Brazil Auctions - Securities.io",
-      "Article Source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLTNFc2ttaXRJN1NMY1czbF9PY3ZZR2laVENxNnl1NXZrMnZOWU5QSHM5UUZHcGhFdWNaSk55bG1VcWN5UjBhOW56elVWa0x1R0F3ODFwZG15LWZJWG1FU0M1R1hiLVJHOFRYQUZxcFByaTBLTm9nZm9PR05ERnVFZXJnSUMweXlMbkUyekJlT29jZw?oc=5",
+      "Date": "2026-12-07 10:09",
+      "Article Name": "The Nordex Group receives new order for 68 MW in Germany - Energy Global",
+      "Article Source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXd4UlRrWld4UFM4MTJ4MURNTHI0QlFXVUYzWWxfczkzNHR6a0ctVVBLbTNGOHdBZndjRkgyT3JkS1BnU1Y3UmVyU1JuZDJLOEVOT1RmMlJseXkycV8tUTkwWU1ZMHlKZUR3NzN3S3VwXzZTSkRiOEp3b21OOVlXSjhzUDBmWVc1NGFxdEJkYXJnS2VhTUYtSHhFUENSMkhFbFE?oc=5",
+      "Key Phrases": "order, MW",
+      "Summary": "The Nordex Group receives new order for 68 MW in Germany Energy Global"
+    },
+    {
+      "Date": "2026-12-07 11:26",
+      "Article Name": "68 MW for repowering in Lower Saxony, Germany: Nordex Group receives order for ten N175/6.X turbines - Renewable Energy Industry",
+      "Article Source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVEV2NnZDT1E5WUZlejFmdzItOTZweFBCMVdqZG5XSGR4YXNIOG1kTEJHcV9FR3hlVEE3TUJROHNWTFowbk8yLTc3aUpCR181NTNiUThFeElUcHRwbXpPbDNqdnZaMDJZZDg4WW5EbFJ4UWkwSGtEY1VCVmc1SVlTdVJqcWgtTmlHSFZPUmwyakZFdUJmMnZBTm5FSFZKZlY4c014RjJVR0V4RjZDcXVOUkx4eEN1dXJuVHl0c1FpUHlWeld6MV9aVEdmcmM1bk9CTEY3aXJ1Q3JTRm41bDFJd19Td3NpYmRxRFN6ajZYeU1NeW44a0lvZHBRX04?oc=5",
+      "Key Phrases": "order, MW, repowering",
+      "Summary": "68 MW for repowering in Lower Saxony, Germany: Nordex Group receives order for ten N175/6.X turbines Renewable Energy Industry"
+    },
+    {
+      "Date": "2026-12-07 08:37",
+      "Article Name": "Nordex bags 68-MW wind repowering deal in Lower Saxony - Renewables Now",
+      "Article Source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUJ6U0NKOGlvcENha2tfN2haUmZlYnBaUlpKMUZzTWM0X0tpZURfTHhYZTlzWEhEanE4cjJ2eG9GV21oS3g4TDR3bzR5THdfRkljTzdNTjVoNm92OWN5ZHVyX0RmSkNveFBYcGpPNlZXcW9XTjh0SzhwRHV1QkdVVzlmRlVXUWRGdEhOVXhndWVIU1cxeDVrR1J3?oc=5",
+      "Key Phrases": "MW, repowering",
+      "Summary": "Nordex bags 68-MW wind repowering deal in Lower Saxony Renewables Now"
+    },
+    {
+      "Date": "2026-12-07 09:01",
+      "Article Name": "Nordex Secures 68 MW Wind Repowering Order For Deinste Project In Germany - SolarQuarter",
+      "Article Source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1MzQWNLcXdLVy1Zc0dwUEY1dFp3RVBydXRkX1VBSFYxemJoTkppZkIyamdPMTFZMnNZSTlXWVhyMEFZMGRzWjN3OTYwQ1lJdFhicmIxS0ZYQ2FEUXNWM0NoMmp4OHNOZkROOTZmOXhYZTF6enlraENMN0Y5M01uaGxkQkNNckhhYm5ac3FnOHZ0RThxTTJTM09VejU4VUdBR0dkQjVwYzdaby1HU3Zr?oc=5",
+      "Key Phrases": "order, MW, repowering",
+      "Summary": "Nordex Secures 68 MW Wind Repowering Order For Deinste Project In Germany SolarQuarter"
+    },
+    {
+      "Date": "2026-12-07 15:01",
+      "Article Name": "Nordex wins 68 MW turbine order for repowering in Lower Saxony - energynews.pro",
+      "Article Source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWlrTHk2SHlXODU2NlZtQU1jY193TEp5Nld1WkJ0bXVSV2V0UlBxYzBENTVqckZ2XzBLN0RFSTQwX3M4Vk12VEprby15LXN4ckxsQTNJZUVJaElwNDk2UnpBVXF2QTBlQThsZDhORVhmd1pMUHQtLUJ2dlRGWkpSTmd3WS1VTEsxUDRmbUlwUzZndw?oc=5",
+      "Key Phrases": "order, MW, turbine, repowering",
+      "Summary": "Nordex wins 68 MW turbine order for repowering in Lower Saxony energynews.pro"
+    },
+    {
+      "Date": "2026-12-07 11:35",
+      "Article Name": "68 MW for repowering in Lower Saxony: Nordex Group secures order for ten N175/6.X turbines - ASSETPHYSICS",
+      "Article Source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWRBV01mcVYyeXVpWDZpdmxkdkJoMzNTcHBhWEhONGUyR1dvNGhESVZyaE1ZeFd1SDJWS211NlY1ek9ORUIxSFl1SXZCY01aSktJZ19EVFc3ZENjTWFudzlXNkYzRlNqWWY1NDNTMk9wb2dLNXVJVzZTTVo3YzNLLWdfd0lEZjRkUjFXVnlXMXRfai1sVlBlUmRRcFRtWGJ2cWxESDRLLWRPQk1TRFlybkRiSmE?oc=5",
+      "Key Phrases": "order, MW, repowering",
+      "Summary": "68 MW for repowering in Lower Saxony: Nordex Group secures order for ten N175/6.X turbines ASSETPHYSICS"
+    },
+    {
+      "Date": "2026-12-07 07:57",
+      "Article Name": "Nordex nabs 68MW German repowering order - reNEWS",
+      "Article Source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWU5SOVpxNTNaLXBZZ1p5bjZYNzFETmdOQWNHLVFLaDhKdU9yNEFtbVRPQTQxZ202SnlTamlSWU9hSWY3TmVTeUd0OXBzNWVSMm4zM3FRSGE5Z3NaalRMVUk1aThVNVBNUjY1dWEzOVJqU0YxTzJXcVZ2NkFtRW1JNnZtYw?oc=5",
+      "Key Phrases": "order, repowering",
+      "Summary": "Nordex nabs 68MW German repowering order reNEWS"
+    },
+    {
+      "Date": "2026-12-07 10:10",
+      "Article Name": "Nordex (LSE:0MEC) Wins A Repowering Order In Lower Saxony - Kalkine Media",
+      "Article Source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYVZ0TWE0V2NJQWs4WW9rdWhpbXltaFdBRk1WQW9UZXhwVEdwVmNPTmV1LWY2a05TQTNmLUEyOURmR2JCWmE2TmFGcUg0RGNRN2tSdHhqdmNWaDRYbG95dnhxUmNGd0ctR2FYdTNQZEpHbnpNcU5jdTd3b295QTRYSXNRdWRQZ2ZWUUNvQWlYbG1NYTk0cGotT0FSQVk?oc=5",
+      "Key Phrases": "order, repowering",
+      "Summary": "Nordex (LSE:0MEC) Wins A Repowering Order In Lower Saxony Kalkine Media"
+    },
+    {
+      "Date": "2026-12-07 06:31",
+      "Article Name": "Nordex Group Wins 68 MW Repowering Order for Ten N175/6.X Turbines at Deinste Wind Farm in Lower Saxony - kalkine.co.uk",
+      "Article Source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2o1QWJFYm9seEY5azdIV0o4WlpqZ0pYZ1VTMjdLX082LWE1OE9JVXA2U0FOb21TbzVkcWtZa0l3WjF0V25JYlZHZ3VPdGNicEJtem5lZ1pRYTBCcnVDY1ZkaDh0SjRpLTJQLXZYN3EyYThzUVZ6NjBXeUJENDdaekJJZnhuMHphZ09fUVp1Z2xrWThXZUFiYUxMOVdJMk1yUUY4aUctdUJWdVdqLVp1ZG9JRFRaMkhxaEw4MGxKN0ZHYnFJTUNXQUpYNE5oWi1oWFl0bjNicFNXZw?oc=5",
+      "Key Phrases": "order, MW, repowering",
+      "Summary": "Nordex Group Wins 68 MW Repowering Order for Ten N175/6.X Turbines at Deinste Wind Farm in Lower Saxony kalkine.co.uk"
+    },
+    {
+      "Date": "2026-12-07 11:09",
+      "Article Name": "Nordex stock wins Lower Saxony repowering order with 68 MW - AD HOC NEWS",
+      "Article Source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa3BMS0h2OGJIZjhqMDB0U2M0TTNIbW9YLURMc0ZXUHRKU3JES2dMa1pscXVGMllTcERHdWxvT3VxUzFMdURlU01uSlJkOGJvMlYxS0c5T1BrNG05OVRtck5SNHphaU9kUVBsUmpXNmFQdkRGR0hnajFseW1uMnZUaS1hRmVKSU96VG9rUVFKYW5wUGdxSHJvOHB3VElCNUhDTTJ1dnp0NGt4OGsycEVUUFFoSkxmZ0o4V2tMdjJR?oc=5",
+      "Key Phrases": "order, MW, repowering",
+      "Summary": "Nordex stock wins Lower Saxony repowering order with 68 MW AD HOC NEWS"
+    },
+    {
+      "Date": "2026-12-07 09:20",
+      "Article Name": "Vattenfall, Enercon and Modvion to test wooden wind turbine tower - Windtech International",
+      "Article Source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM0ZFMnJXdnc1N3BpU0Y5U0FKUnZTSEFSNE5oYTFRWFlVUzB0RUNzZVB3Z0ZQb2dqOFFtVTZFLUo3SV8xNjlyRGRGT0szWXZwbW1EUks4VU5ERFVSelh2Zk5keGZkTHRjTnNiNnZyNlJjaWUwckdOSUdCc2pYQnhrUzdEb2szXzdnY2Z0QlpUUHFlV1ZMek5vaDJ6Vld5V1Q3bUxXelRzWnZ4QU9GMXpBd055QmdZbVU?oc=5",
+      "Key Phrases": "turbine",
+      "Summary": "Vattenfall, Enercon and Modvion to test wooden wind turbine tower Windtech International"
+    },
+    {
+      "Date": "2026-12-07 20:17",
+      "Article Name": "Vattenfall, ENERCON and Modvion target 7 MW on a wooden tower - energynews.pro",
+      "Article Source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHJNT3dnU3JOR0k2cWlWb0JfWXhUWXFGQUVMbHo3NnJ2X1U1NG8wZ2FSTlFRaS1adW5NZk1iWkpDZ2l6c1FzVEw3dDhGZjBGTm9VWC1NV2owSDE1WTByU3VBdG83bDl4V1lWbTRVQ2trd3Y3SkhUclNTU2ZVdXFiOTg4dUQ2WHN0aVdJTng2bw?oc=5",
       "Key Phrases": "MW",
-      "Summary": "Neoenergia Wins 210 MW of Battery Capacity in Brazil Auctions Securities.io"
+      "Summary": "Vattenfall, ENERCON and Modvion target 7 MW on a wooden tower energynews.pro"
+    },
+    {
+      "Date": "2026-12-07 11:15",
+      "Article Name": "Vattenfall and Enercon to test 175-meter wooden turbine tower - EnergyWatch",
+      "Article Source": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiUGVacjFIX1M2VVNOTDB5OHlCMmlvT3JkQ3FCa1FHSFpHenVfUUNiVU82UFd4SmM0LVF2MFIwMWZiZUxXdGJLT1VTNllJcTkxcFN3T3N2YWdYMDdtWFRfTEM0bklveUdCckFR?oc=5",
+      "Key Phrases": "turbine",
+      "Summary": "Vattenfall and Enercon to test 175-meter wooden turbine tower EnergyWatch"
+    },
+    {
+      "Date": "2026-12-07 11:52",
+      "Article Name": "Wind turbine towers made of wood: Vattenfall enters partnership for a pilot project - Vattenfall",
+      "Article Source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMVYtQnlVS1dRaDQ3djh1R3dONTVQdjZXNVdCbEJMZFlId1poT3MxSDlMRG5HYUFxaDY3ZWhEUDVLMjZndldXWFhQYnFhek8tY2VkdlpQMWhlWUN1a08yWWhKY2FfV0lOZ1hubXFrdmstVV8yNXljRkdWVUUzYVdIY3J5QXRDMFZBWmFTRk1MSUhUMklkQ2RiWUxqakl4cjRTMVR2M0R4eWxVZld1X0RNbkZjcnk2OG1BMUhYdVhud096Ni1yakRnZ2FRRGtYVzJrV01sQnJ0Vmpsdw?oc=5",
+      "Key Phrases": "turbine, partnership",
+      "Summary": "Wind turbine towers made of wood: Vattenfall enters partnership for a pilot project Vattenfall"
+    },
+    {
+      "Date": "2026-12-07 10:35",
+      "Article Name": "Wooden Wind Turbine Towers Could Reshape Europe’s Heavy Haulage Market - Breakbulk.News",
+      "Article Source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0ZqTzdHUTRfcGVDTEQ4X1ZtN3hzc01reFdKdlprdVVDcUFyUjM5WXgwQTRLVEUyeUItY3R0RnUtVmUwQURodzZvdHlZR0YzWEw2ZktEU1FFZnZiT0pLUTdhclRNZFpzdjZiRjdCR24zal9XaVgtX0FDYTZpRjlQODRQWG11OWhYTWhUZUNWMHBXLWtoNGtJeQ?oc=5",
+      "Key Phrases": "turbine",
+      "Summary": "Wooden Wind Turbine Towers Could Reshape Europe’s Heavy Haulage Market Breakbulk.News"
+    },
+    {
+      "Date": "2026-12-07 10:31",
+      "Article Name": "Vattenfall, Enercon, Modvion to pilot wooden tower for 7-MW turbine - Renewables Now",
+      "Article Source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJHNVkxenA5dVpUTEJGQXNkZFppZ2dVeU50cTk1WUNtTVJ4NXFsSEVZcE1aVDNXQXp0NlRQY0RvWjQ2TFQtcDN2cnljcjFIUk5NZGlxUVBPdEp4OXVuUFcxVzl1X3FZNHViNUNUOGZnMWZMOEhLdnItTnptdVFSb3pyN1p2bjlGMUlnYnZ5S2ZjdFplSzF6dEh0QlZFNzkyOVNjTVlHdlM?oc=5",
+      "Key Phrases": "MW, turbine",
+      "Summary": "Vattenfall, Enercon, Modvion to pilot wooden tower for 7-MW turbine Renewables Now"
     }
   ]
 }
