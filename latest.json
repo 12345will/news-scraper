@@ -1,124 +1,33 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "rows": [
     {
-      "Date": "2026-12-19 05:44",
-      "Article Name": "Top 10 Best Wind Turbine Manufacturers In India In 2027 - Inventiva",
-      "Article Source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOFZ5VWVCeUg1d1A2ODVMaDhhWWNWbFNhNV9GRVVoSWk1U21VTXQ5Y0JtbnJKSWZfQkVMNk9acjVBTnhFQzA2SzFuNngxcEVZR1lKM01MVktBZEtjZFZYNC1McFV0clVHYm1ma1N5S0lVSkhQOEhoTWw4alBES096cDhhcmhIX1NlSDhiZUIwWUdVTVR3ZGc?oc=5",
-      "Key Phrases": "turbine",
-      "Summary": "Top 10 Best Wind Turbine Manufacturers In India In 2027 Inventiva"
-    },
-    {
-      "Date": "2026-12-19 03:11",
-      "Article Name": "GE Vernova wins contract to supply three gas turbines for new 150 MW backup power plant in Newfoundland and Labrador - Energies Media",
-      "Article Source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XLXIzeEJuNFZkcmptWFhKdVhudjl5Z0xpWDVDSlYyc2F4YUhLcnZ0cHJRWTV3RlBFd3lEcWhIZ3U1cXFrcjBuTDNCYzROZlVqa0ZWMEhJaEx0MU9oRDBydndOLTFPNHpWQ1lxXzczbjg?oc=5",
-      "Key Phrases": "MW, contract, supply",
-      "Summary": "GE Vernova wins contract to supply three gas turbines for new 150 MW backup power plant in Newfoundland and Labrador Energies Media"
-    },
-    {
-      "Date": "2026-12-18 22:15",
-      "Article Name": "GE Vernova wins order to supply three gas turbines for Kyushu Electric Power's Shin Oita station in Japan - Energies Media",
-      "Article Source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tRkQ1bExsVFhTLWpqc1E1b0RsTlVKRnY0YWQwaGd4eGlWZVRVRFVYX2puVm5ZRjA5V3JYcFdSUnNuYk5XekxmZWJqVjdtOVZnZDRELWxHVGNYamhJTXFlWWFYX0hDdw?oc=5",
-      "Key Phrases": "order, supply",
-      "Summary": "GE Vernova wins order to supply three gas turbines for Kyushu Electric Power's Shin Oita station in Japan Energies Media"
-    },
-    {
-      "Date": "2026-12-18 19:56",
-      "Article Name": "World Wind Blade Inspection Equipment - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
-      "Article Source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVlNJRGhkYmpmMlZkQlZKTnhZeVNTSDlXcjE4eG14akYtdkFSZlg0MVhFWXQzQ0lUWTRGQWU5SmpkV0VlanRtRHpQRXNxQXZuMlFOSVFNcG41LTNfMkxXdG1fZk00enEzTUZwWnVmWHF2R2dqM3YxZlVjUjgtcWtTdW9MSlE4WXRxZHllV0lreGxkUkZseTlvU3RfNngtWklYZk9MVTdXN2xWZU1ORDZuT2syXzZHWk1nSU0za250SDVZc1d4a1laOTc1X3JMS0YyaXc?oc=5",
-      "Key Phrases": "blade",
-      "Summary": "World Wind Blade Inspection Equipment - Market Analysis, Forecast, Size, Trends and Insights IndexBox"
-    },
-    {
-      "Date": "2026-12-19 06:22",
-      "Article Name": "Metal Frame CEO: “Our 2027 goal is to sell 200 MW of agrivoltaics in Italy, with Ireland and Mexico in our sights.” - Energía Estratégica",
-      "Article Source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORzJwRGRYSTl3a3pDTUNocVV1T1A0cS1MZk9kQU5iaGtPcnFRU2o1WnJFY1RWT2F1a2d4ZHozMEw0ZllueFRFdUpsSERXWkg2NTBCekIyelh4OHJBVlQ4ZmJHcFE1QXkyTzdHS3NsRU52TXZSNmRVNWc0X0tRank5MW1NNDBkYXFjZjNTMGREM3lYVGxVb09jaEN6VkpzQWFobVlxMVdqOWhOMm5uQTRXSUREa0NPWmFTZWliUkJfV01xd1dFcWVTUVQ5VlhGN0xRLXpXT3R0M2hiQ0RtRnpJVVpSaFBqMVR1UVM0NHJSRFAtVFQwOHhlT05VVWphbGo4V1dmclMyZw?oc=5",
-      "Key Phrases": "MW",
-      "Summary": "Metal Frame CEO: “Our 2027 goal is to sell 200 MW of agrivoltaics in Italy, with Ireland and Mexico in our sights.” Energía Estratégica"
-    },
-    {
-      "Date": "2026-12-18 21:11",
-      "Article Name": "What Is Workday (WDAY) Gaining From Its New Hospitality Finance Partnership? - Yahoo Finance Singapore",
-      "Article Source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGRKTWNXVTA4b1QwdTVwNTVaako4TEdlT09GLXEwaVRGY09iemhQNmdWZEZic3JZVVV6Rk00Q291VmpxYXhjU2VCR2ozODIxeFJuQlRad0FYUExJam1JRzlnVkNhZHNDNDY1Q0Y4VnQ3cUZuMGg4V0l1d0E3SVpvNjBZY0tkaFBWZFFrLUFzTDF0MGc?oc=5",
-      "Key Phrases": "partnership",
-      "Summary": "What Is Workday (WDAY) Gaining From Its New Hospitality Finance Partnership? Yahoo Finance Singapore"
-    },
-    {
-      "Date": "2026-12-19 01:33",
-      "Article Name": "Buhawind, Mapúa, MMSU to build offshore wind workforce - InsiderPH",
-      "Article Source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OFZ3dFBtVnZnU25DeExKQ1ZxOG13OEY3TFhnRFN3SmF4TzFmUUlONmxQcXVvdmkyNXYyM2UzYjZkRDVpTjZXN2taUzlLUVM1SkthTkdnT1VBT1oyVENmRkdBbjliakZnN2h5bldsUGFQdER0bEJkeUtoYlNhMU0?oc=5",
+      "Date": "2026-12-19 23:00",
+      "Article Name": "Buhawind, Mapúa, and MMSU Step Up Offshore Wind Skills Training - BusinessMirror",
+      "Article Source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWpCNVhKaW1XeTg1WENsTkw4cl9NZkdQU1Y2VUsxam5EbWxPQTZCbG56NGtrR2xLQjJDSDZlOG4zRDVIcldnSUxhRXNBUDh2SGZaZl9uYTNOdHg0ZllMczVtSHZpYWxxejE2QWRKSFhHc1VESmtqd1poNGpRSkpRM0tVd3BwNTJtRTNHUmhMeWVWWXR0MGtRcDNDWmEzbTUxNDdtTnVB?oc=5",
       "Key Phrases": "offshore",
-      "Summary": "Buhawind, Mapúa, MMSU to build offshore wind workforce InsiderPH"
+      "Summary": "Buhawind, Mapúa, and MMSU Step Up Offshore Wind Skills Training BusinessMirror"
     },
     {
-      "Date": "2026-12-19 10:41",
-      "Article Name": "Nordex stock gains as company secures 60.8 MW German order - AD HOC NEWS",
-      "Article Source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQXZZMW5RU2tIREZDbVdnLTFkNkR2VjJaVkp2Y3A5UnkyTDNpMUFUQUdFQlZmNDJPb3RYY0VOSTRIaXhXaGhKbGR3c2Zad1NFNFh4M015clByV1N2MnFPeG1tODVhSUo1NGU3ZGxkWDFzSHVTdVFtNmZPdXpwa2hCTFpaY0VHbld2T09heTdkQTF5XzFVU3RHWVJXWjVWVGxpTkdKeFJ0YWo4cklQOGVCWXE4Z0luZ2lUR1hVdUtB?oc=5",
-      "Key Phrases": "order, MW",
-      "Summary": "Nordex stock gains as company secures 60.8 MW German order AD HOC NEWS"
-    },
-    {
-      "Date": "2026-12-18 19:06",
-      "Article Name": "Ørsted brings 920 MW of offshore wind farms online in Taiwan - Inspenet",
-      "Article Source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HWGQ1Z1RWTGdheXE0aTRSNjlaazd6Z1hSNnUzbzdKT2NSTE1nc2UyNjJtZFpVQkpIUGN0WTdvSDl6ZGY2RFA4bzNpMWkzd3pnckJTNlVXcEdFcjdORV91Z3pPS2FrdVNBV2NrcFU1OXc?oc=5",
-      "Key Phrases": "MW, offshore",
-      "Summary": "Ørsted brings 920 MW of offshore wind farms online in Taiwan Inspenet"
-    },
-    {
-      "Date": "2026-12-18 21:12",
-      "Article Name": "World’s largest offshore wind farm in North Sea generates first power - Engineering and Technology Magazine",
-      "Article Source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWmMwVkYzQTFHUzZ1cXludHVNNm1mSHU3WndTVjd3ZWRZYVA5bjR1SndwYU5KeTlfRE1aNGs0TzhVV2ZNT08ySDdhTEtOaWxEbVV3MFNCOWRyQnZYUEt5dFlfNDktS2haeHg1SVpiRXF6bmtZbEt3OFdSa1RPUVZYU2VncXBfZHhseVF1SktRR2tZT3hMMlpjWmVtWC04b3RwTTcwQg?oc=5",
+      "Date": "2026-12-20 01:13",
+      "Article Name": "Statkraft signs PPA for Norfolk Vanguard East offshore wind farm - TGS 4C Offshore",
+      "Article Source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjcwUThkaDJ4bnYwQ2NYUE1zRFFydllPLWhNVVpseGFFUUNETENicHViSkRDa0dSNlZVYmdfa1ByMGt2Wl9Nak1RR21kdE8tdDdiTVVDMXBrTmZuZS03cnVPaF9HZFdpb3JEWEFoYW1LUWFYSldackVPcklUUHc2ei1PYV95UHZyRGNwbFdieG8wV0I1a3h1a2F6RGs2dHpjbXhXNlBVWGs?oc=5",
       "Key Phrases": "offshore",
-      "Summary": "World’s largest offshore wind farm in North Sea generates first power Engineering and Technology Magazine"
+      "Summary": "Statkraft signs PPA for Norfolk Vanguard East offshore wind farm TGS 4C Offshore"
     },
     {
-      "Date": "2026-12-19 10:35",
-      "Article Name": "PGE stock: Two Baltic offshore wind deals reshape growth pipeline - AD HOC NEWS",
-      "Article Source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEFXQlFPR2lSZlJUNGIxcm5WNFVkNm51MmdEUVB5UktqSm1ubG5oQzhXQzMwSHFQd1lvTmp3bG5kbll6aC1iLVBVeDIwN2ZDdU9FbUNPaDRjalBpaTdXVGkyREhSSGpKSDZxUDhqTnBuR1lTMkN1MXJOQzRzcVBqMUloRnVlR2VhaFlyYzhvbjByN2VGX1JGbWYzSk9kTHA0WTh5ZGlBQjZ5UUZUcDhpcmNicllVX2Q5M1ZPYTNtZXdVYUNfZUE?oc=5",
-      "Key Phrases": "offshore",
-      "Summary": "PGE stock: Two Baltic offshore wind deals reshape growth pipeline AD HOC NEWS"
-    },
-    {
-      "Date": "2026-12-18 22:30",
-      "Article Name": "Offshore wind, Capitol changes, data privacy: CT politics news - CT Mirror",
-      "Article Source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTnNCUGx6RDZneDRkZHBoWFk3M2dBM3dmc3F2YmlBYjVUUDRJeS16WkswTVpNcFd2Sk5sQzMyVUJkMXlISnJhbzc1WnVndi11a2xaZkhXM1Fmb0E5VU1XeWp2NVl4dXZyV3pydVFhTGhzaWFmWmNDMUFpOFJKeGRkRXhxTUhZS3ljVW9yeTdKSGtycGpLQUZj?oc=5",
-      "Key Phrases": "offshore",
-      "Summary": "Offshore wind, Capitol changes, data privacy: CT politics news CT Mirror"
-    },
-    {
-      "Date": "2026-12-18 18:20",
-      "Article Name": "BOEM Announces Provisional Winners Of $757.1 Million California Offshore Wind Lease Auction - Legal 500",
-      "Article Source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdEo4bTlEaDV0MXRLYi1GSk1fSnpsVllhYzFPbmhmMUx3OGtTcEIyenhSRGVlQW4wQ0JKT2ZKWUxiVzFDWk9aVU9UbnRybG1MclFyWUpHMWE0WC1sbzluSTBNdlM0V0M2QVI3M2xMa0t1VXRwVzlBbWxrbHBoX3d5YXhjWDdCejJGclIySmtVNVVWa1ZDdVlFbjlnVHhSUm5HNkdZLWFFLUJOYkp2VHN5aEg4Q2QyNTJldjVlTkFNeHB6Q29sSVl1bzZBU0lBZFJkZ3FHSkFPUDVrTnRhUUFmNDdQTlFOWFhSVFZOSDVJU18tYWpFMm9kWDhObC14ckpF?oc=5",
-      "Key Phrases": "offshore",
-      "Summary": "BOEM Announces Provisional Winners Of $757.1 Million California Offshore Wind Lease Auction Legal 500"
-    },
-    {
-      "Date": "2026-12-19 06:05",
-      "Article Name": "Iberdrola agrees to buy 403MW of Greek onshore wind from Aer Soléir - Utilities Middle East",
-      "Article Source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VZ2FvNWtNTWJXclJWQ3AtelNDbGNGNzVwelpfMHYwVFlwVUVjdEsteEdNQXA0bmQ5eVQ0Z1dUQ1Rpa1h1UVJiVEs0X1BVaGVWYWJlNXl1OTVnNVBiem4wekVXWVViZjA0NV8xM0JB?oc=5",
-      "Key Phrases": "onshore",
-      "Summary": "Iberdrola agrees to buy 403MW of Greek onshore wind from Aer Soléir Utilities Middle East"
-    },
-    {
-      "Date": "2026-12-19 05:01",
-      "Article Name": "Iberdrola agrees to acquire 403 MW of wind power in Greece from Aer Soléir - marketscreener.com",
-      "Article Source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZndZMmF4RnFtOHZPSEcxOVZlckRxaVQxbE5lb0RNQkFuOHRvSnlQNkJGVm5kVTMtOG9SRjVWbTkwWTdRUWotci1HcEFPWFRoeldQd2FOX2hObWdrNF9YMXZta0MtU1R1bU1ZelFmTWtrLWlFVE9sNV9fR2tpcml0QVNCQ2h4ZHJJOHlja2I2X0NNZzAyU0hFTzJGRTFjU2lKcHZZemVKM3JnaElrem5ZWmVZcUFXd0QtSnJUcXdzOVVrRXFQZmc?oc=5",
-      "Key Phrases": "MW",
-      "Summary": "Iberdrola agrees to acquire 403 MW of wind power in Greece from Aer Soléir marketscreener.com"
-    },
-    {
-      "Date": "2026-12-18 19:07",
-      "Article Name": "1.4 GW offshore wind farm starts producing power with 85 of 95 turbines installed - Yahoo Finance",
-      "Article Source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmtQbnF4TVlPWXlkSWRhRG9XNFRPVG92Ui15NWFpMEN5NHZyaEQ5UTFQT3p3TUtYTGg4dTA3TGIzTi1oSm0yemh4d25Sc0VGQ0lQaGxCdVhSdjlGcE1KQXhwZHRuVkVCTTl1bU9CQVlJQzhQZG50VVYyd1QtdVN4SXJpNA?oc=5",
-      "Key Phrases": "GW, offshore",
-      "Summary": "1.4 GW offshore wind farm starts producing power with 85 of 95 turbines installed Yahoo Finance"
-    },
-    {
-      "Date": "2026-12-19 06:15",
-      "Article Name": "Equinor selected to supply LNG cargo to Greece in January 2027 - Trend News Agency",
-      "Article Source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzT1VRTVpPXzAtV0ZPUUZNRGxjZzJTNEhQM25yUmNjQ2FVVzhUTVlOdDFoeEtOZEhrckFydF9rTzV5bkpCZG12VmVZUFYwMFl5WF9xRERqWXhRQQ?oc=5",
+      "Date": "2026-12-20 14:08",
+      "Article Name": "How Power Supply Begins Will Impact Iberdrola Stock Investors - Simply Wall St",
+      "Article Source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXRPZ1VzRWp4eU13eGhaZlFNMVFfanJjOHZZMFYwN2FRVUllbGRWY1diLWpiRm9YUHpLODRSUEtQODVzRjBhV0Uzak5JbmhUeldCUUtxVnNfeFRHU2pSX0ROMzdSS0hFSDktQi1MNnc0NENmNWVnd2pMWkZCX2ZwR3BxWnFyVVdfVFBvbF81WEJrLTc3WDhQXzVwN0hUdjh3Ym03dmtFRFUxYXo0YWUzcXJNd1ZmS1d0RFMzRkNHWC0tLUs2TmUxZ0hqRTXSAdIBQVVfeXFMTkl5OHQ4WF9Tck9iMDhCclJ2UElxNU1LNzBtVHBPVEFraFdyT0hPTUhqUHNfX0pjN19hSVlkWE80ZnROeU5xRFpGNS1JYVlOaWxmVWJYUVJqelRsZmRYcGV5RF96c2FLTmJBV2FNU1pWbmhtaEpDc052dUZpM2w1Y2hTNWRPUk1qQzJaeDZDOHRkXzE4aDhiV1BBdFFibHM0VU8wdWNDMUg3cU4ySVFJT0tpbW90aEFKdXktZUJ6WjRCNzBMR2lWQzlXbVhRMzdyYjJn?oc=5",
       "Key Phrases": "supply",
-      "Summary": "Equinor selected to supply LNG cargo to Greece in January 2027 Trend News Agency"
+      "Summary": "How Power Supply Begins Will Impact Iberdrola Stock Investors Simply Wall St"
+    },
+    {
+      "Date": "2026-12-19 20:55",
+      "Article Name": "Britain’s Dogger Bank unmanned offshore wind platform cuts designed topside weight per megawatt by 70% by eliminating crew facilities - EcoPortal.net",
+      "Article Source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZkNtZGpBaS16Tk9oRnZIVU9OUFRJZnBOOXFiWjBRcWREOW1NQlNKNmpqUTc2ZkxabG9DaC11aXh0MTdIU29nV1hpQnRjREJvR0lqdnN5Y3JXVl96WGMzdFJlSEdkdW1EN2JlX1VERnBRTVQtWF81ZF80dmo0M3JOdw?oc=5",
+      "Key Phrases": "megawatt, offshore",
+      "Summary": "Britain’s Dogger Bank unmanned offshore wind platform cuts designed topside weight per megawatt by 70% by eliminating crew facilities EcoPortal.net"
     }
   ]
 }
